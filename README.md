@@ -1,5 +1,7 @@
+## Hi there 👋
+
 <!--
-**Echlorine/Echlorine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**e-chocolate/e-chocolate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -12,17 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi there 👋
-![](https://badges.pufler.dev/visits/Echlorine/Echlorine?style=for-the-badge)
-![](https://badges.pufler.dev/years/Echlorine?style=for-the-badge)
-![](https://badges.pufler.dev/repos/Echlorine?style=for-the-badge)
 
 Here are some ideas to get you started:
 
 - 📫 I’m currently working on **Reinforcement Learning**
 - 📖 I’m currently learning **Deep Learning** & **Back-end**.
 - 📝 Blog: [Yuki's Blogs](https://blogs.echocolate.xyz/)
-- ⚡ Fun Facts: Games, Animes, Coding
+- ⚡ Fun Facts: Games, Animes, Coding, Travelling
 
 - - -
 #### Platform & Tools
@@ -36,4 +34,4 @@ Here are some ideas to get you started:
 [![](https://img.shields.io/badge/-Nginx-269539?style=flat-square&logo=nginx&logoColor=ffffff)](https://nginx.org/)
 [![](https://img.shields.io/badge/-AutoCAD-b42b24?style=flat-square&logo=Autodesk&logoColor=ffffff)](https://www.autodesk.com/products/autocad/)
 
-![](https://github-readme-stats.vercel.app/api/top-langs?username=Echlorine&layout=compact&&langs_count=10&hide=html,css)
+![](https://github-readme-stats.vercel.app/api/top-langs?username=e-chocolate&layout=compact&&langs_count=10&hide=html,css)
